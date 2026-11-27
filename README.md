@@ -4,8 +4,9 @@
 
 ## 从哪里开始？
 
-- [R次元官网](https://readai.top/site/?utm_source=github&utm_medium=referral&utm_campaign=readai_launch)：查看推荐故事和站点入口。
-- [R次元作品库](https://readai.top/site/library.html?utm_source=github&utm_medium=referral&utm_campaign=readai_launch)：按书名或题材找已开放的作品，再从作品详情进入游玩。
+- [R次元官网](https://readai.top/site/?utm_source=public_repo&utm_medium=referral&utm_campaign=readai_launch)：查看推荐故事和站点入口。
+- [R次元作品库](https://readai.top/site/library.html?utm_source=public_repo&utm_medium=referral&utm_campaign=readai_launch)：按书名或题材找已开放的作品，再从作品详情进入游玩。
+- [立绘文游新手指南](https://readai.top/site/guide.html?utm_source=public_repo&utm_medium=referral&utm_campaign=readai_launch)：了解怎么选择故事、试读和探索分支结局。
 - [会员与定价](https://readai.top/site/pricing.html)：确认试读范围、会员和单本解锁规则；以官网页面为准。
 
 ## 这个仓库是什么？
